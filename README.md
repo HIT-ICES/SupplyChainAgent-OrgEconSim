@@ -12,6 +12,8 @@ Organizational Agent Skills &nbsp; | &nbsp; Executable Economy &nbsp; | &nbsp; M
 
 SupplyChainAgent is a research platform for studying how LLM agents operate as enterprises and how their decisions produce supply-chain dynamics. Enterprise analysts and department Skills work with role-scoped observations and a private blackboard. A programmatic economic environment validates their proposed actions and advances inventory, cash, capacity, production, deliveries, and transaction commitments across simulation rounds.
 
+This repository accompanies the paper **Organizational LLM Agents for Multi-Firm Economic Simulation: Executable Decisions and Inter-Firm Dynamics**.
+
 The repository brings together the **enterprise agent architecture**, **economic execution engine**, **controlled experiment suite**, and **English results-review interface** developed for this research. Use Agent Skills for model-driven decisions or a scripted controller for deterministic reference runs. Visitors can explore published results without a model account; operators can configure independent experiments on their own installation. The [published paper dataset](https://github.com/gogogoGoya/SupplyChainAgent-OrgEconSim/releases/tag/data-v1.0.0) provides **46 experiment archives** for local review.
 
 ![Architecture: enterprise agents exchange structured actions and observations with a supply-chain environment.](docs/assets/architecture-overview.png)
