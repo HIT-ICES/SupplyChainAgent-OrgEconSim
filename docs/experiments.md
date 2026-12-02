@@ -7,16 +7,22 @@
 | Group | Question | Decision arrangement |
 | --- | --- | --- |
 | C1 / RB | Does the configured environment reproduce its reference mechanism under rules? | Fixed Rule Script |
-| C2 | Can constrained Agent decisions reproduce the selected classical mechanism? | Organizational Agent Skills with mechanism-oriented policies |
+| C2 / AG | Can constrained Agent decisions reproduce the selected classical mechanism? | Organizational Agent Skills with mechanism-oriented policies |
 | C3 / AG-OC | How do profit, cash, service, and risk objectives reshape behavior? | Organizational Agent Skills under operating objectives |
 | S0 | Can an enterprise diagnose and address the designated operating constraint? | Controlled FD case; condition depends on selected preset |
-| Full / MA | How does the complete organizational FD controller perform? | Analyst, departments, and shared coordination |
+| Full / MA (FD) / AG | How does the complete organizational FD controller perform? | Firm Analyst, departments, and shared coordination |
 | NA | What changes without dynamic enterprise diagnosis? | Department decisions with neutral diagnostic context |
 | NC | What changes without additional shared coordination? | Analyst and authorized department facts; shared projections/messages removed |
 | SA | What changes when enterprise functions are consolidated? | Unified enterprise LLM decision task |
 | E1 | Can the supply chain continue operating across successive external changes? | Long-horizon adaptive enterprise decisions |
 
 Condition labels identify the experiment design, not a guaranteed ordering of results. The four [economic guides](configuration.md#scenario-guide-index) explain their matching scenario IDs and mechanism-specific evidence.
+
+## Review paper results or launch new runs
+
+The [published dataset](data_download.md) provides the 46 analyzed runs listed in the paper, with one archive per recorded trajectory. In the economic scenarios, the interface's C1, C2, and C3 labels correspond to RB, AG, and AG-OC in the paper. In FD, the paper's AG condition is the full organizational controller labeled Full / MA.
+
+The steps below start new jobs on the current release. Presets define the scenario and decision arrangement. The [execution protocol](architecture.md#concurrent-decisions-and-shared-state) for new jobs serializes business mutations. The archived paper runs used same-depth concurrent execution and can be inspected directly in the viewer.
 
 ## Launch one job
 
@@ -41,7 +47,7 @@ firm_ablation_fdN_nc     No additional shared coordination
 firm_ablation_fdN_sa     Unified enterprise decision
 ```
 
-All four use 20 rounds: **R0–R9 construction; R10–R19 decision window**. The current matched protocol is `fd_ablation_2026_10_26_v1`. It fixes the designated case construction, economic rules, five-round history, execution adapter, three attempts per task, and 300 seconds per attempt. The architecture/information component is selected by the arm.
+All four use 20 rounds: **R0–R9 construction; R10–R19 decision window**. For new FD jobs, the matched ablation configuration is `fd_ablation_2026_10_26_v1`. It fixes the designated case construction, economic rules, five-round history, execution adapter, three attempts per task, and 300 seconds per attempt. The architecture/information component is selected by the arm.
 
 Base `single_case_*` entries and their historical configuration selectors remain available. For a matched comparison, select the dedicated Full/MA, NA, NC, and SA entries in **Experiment / ablation condition**, rather than relying on a historical selector or a previously created job.
 

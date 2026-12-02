@@ -10,15 +10,15 @@ Organizational Agent Skills &nbsp; | &nbsp; Executable Economy &nbsp; | &nbsp; M
 
 </div>
 
-SupplyChainAgent is a research platform for studying how LLM agents operate as enterprises and how their decisions produce supply-chain dynamics. Enterprise analysts and department Skills work with role-scoped observations and a private blackboard. A programmatic economic environment validates their proposed actions and advances inventory, cash, capacity, production, deliveries, and transaction commitments across simulation rounds.
+SupplyChainAgent is a research platform for studying how LLM agents operate as enterprises and how their decisions produce supply-chain dynamics. Firm Analysts and department Skills work with role-scoped observations and a private blackboard. A programmatic economic environment validates their proposed actions and advances inventory, cash, capacity, production, deliveries, and transaction commitments across simulation rounds.
 
 This repository accompanies the paper **Organizational LLM Agents for Multi-Firm Economic Simulation: Executable Decisions and Inter-Firm Dynamics**.
 
 The repository brings together the **enterprise agent architecture**, **economic execution engine**, **controlled experiment suite**, and **English results-review interface** developed for this research. Use Agent Skills for model-driven decisions or a scripted controller for deterministic reference runs. Visitors can explore published results without a model account; operators can configure independent experiments on their own installation. The [published paper dataset](https://github.com/gogogoGoya/SupplyChainAgent-OrgEconSim/releases/tag/data-v1.0.0) provides **46 experiment archives** for local review.
 
-![Architecture: enterprise agents exchange structured actions and observations with a supply-chain environment.](docs/assets/architecture-overview.png)
+![Architecture: firm agents submit structured action proposals and receive observations and feedback from the programmatic economic environment.](docs/assets/architecture-overview.png)
 
-*Architecture overview (Figure 1 in the manuscript). Enterprise analysts, role-specialized agents, and private blackboards interact with a programmatic supply-chain environment through structured actions, observations, and feedback. The topology shown is an example; firms, departments, information visibility, initial state, and economic mechanisms are configured per scenario. [Open the full-resolution PDF](docs/assets/architecture-overview.pdf).*
+*Architecture overview (Figure 1 in the manuscript). A Firm Analyst, role-specialized agents, and a Private Blackboard coordinate decisions within each firm. Firms submit structured action proposals and receive observations and feedback from the programmatic economic environment. The topology shown is an example. Firms, departments, information visibility, initial state, and economic mechanisms are configured per scenario. [Open the full-resolution PDF](docs/assets/architecture-overview.pdf).*
 
 ## What the Platform Provides
 
@@ -27,7 +27,7 @@ The repository brings together the **enterprise agent architecture**, **economic
 | Enterprise organization | Analyst, functional department Skills, authorized observations, private coordination, and a single-agent alternative | Compare diagnosis, coordination, and division of responsibility |
 | Economic execution | Action validation, execution receipts, inventory, staffing, capacity, production, and finance | Connect proposed decisions to actual business-state changes |
 | Inter-firm exchange | Requests, proposals, bilateral acceptances, confirmed orders, delivery, and settlement | Follow transaction lifecycles and operating dependencies |
-| Experiment design | Five enterprise diagnosis cases, four economic mechanisms, topology presets, and long-horizon shocks | Study firm capabilities and system-level dynamics under configured conditions |
+| Experiment design | Five controlled firm-decision cases, four economic mechanisms, topology presets, and long-horizon shocks | Study firm capabilities and system-level dynamics under configured conditions |
 | Experiment management | Frozen job configurations, isolated workspaces, feedback-driven retries, serial batches, checkpoints, and source/Skill fingerprints | Execute and inspect comparison groups with separate run artifacts |
 | Evidence review | Round-level states, decisions, messages, receipts, metric definitions, charts, comparisons, and downloads | Trace an observed outcome back to the records that produced it |
 
@@ -144,7 +144,7 @@ The default bind address is local-only. For an external website, place this serv
 
 [**Simulation Dataset v1.0.0 — download the release**](https://github.com/gogogoGoya/SupplyChainAgent-OrgEconSim/releases/tag/data-v1.0.0) · [Run index CSV](https://github.com/gogogoGoya/SupplyChainAgent-OrgEconSim/releases/download/data-v1.0.0/RUN_INDEX.csv) · [Download and use guide](docs/data_download.md)
 
-The release provides **46 independent run archives: 34 LLM-driven runs and 12 scripted references**, comprising 1,500 recorded simulation rounds. Each attachment is one `.7z` run archive; choose individual experiments or download the full set. Data are distributed as release attachments and are not included by `git clone` or GitHub's automatically generated **Source code (zip)** download.
+The release provides **archives for the 46 analyzed runs (34 LLM-driven runs and 12 scripted references)**, comprising 1,500 recorded simulation rounds. The manuscript's evaluation design describes how these runs were retained from the development inventory. Each attachment is one `.7z` run archive; choose individual experiments or download the full set. Data are distributed as release attachments and are not included by `git clone` or GitHub's automatically generated **Source code (zip)** download.
 
 | Dataset | Runs | Rounds per run | Conditions |
 | --- | ---: | ---: | --- |
@@ -185,7 +185,7 @@ Each FD case provides the following comparison conditions in its existing scenar
 
 | Condition | Decision arrangement |
 | --- | --- |
-| Full / MA | Enterprise Analyst and functional department decisions with coordination |
+| Full / MA (AG in the paper) | Firm Analyst and functional department decisions with coordination |
 | NA | Department decisions and coordination, with neutral context in place of model diagnosis |
 | NC | Analyst and department decisions using authorized facts, without additional shared coordination or department messages |
 | SA | A single enterprise LLM task performs diagnosis and produces all enabled functional decisions |

@@ -56,7 +56,7 @@ Begin with the true-demand/market-heat timeline, then compare enterprise plans a
 | Metric | Implemented meaning |
 | --- | --- |
 | Synchronization index | `clip(1 - CV(planned quantities), 0, 1)` across enterprises; zero for a non-positive mean or fewer than two observations |
-| Overproduction ratio | Aggregate planned quantity divided by true demand |
+| Planned-output-to-demand ratio (viewer: Overproduction ratio) | Aggregate quantity in production plans created in the preceding round divided by current true demand |
 | Inventory pressure | Aggregate inventory divided by true demand |
 | Growth synchronization | Fraction of comparable enterprise plan changes aligned with the heat trend |
 | Herding index | Weighted combination: 0.45 synchronization + 0.35 clipped heat + 0.20 clipped excess-production component |

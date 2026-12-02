@@ -57,7 +57,9 @@ FD experiments have an explicit construction stage, R0–R9, followed by a decis
 
 ## Concurrent decisions and shared state
 
-The current execution protocol is `ordered_business_commit.v1`. Model generation may run concurrently where configured. Business mutations are ordered by queue depth and then firm/department ID in the session workflow, and shared-state execution is serialized. Cash, stock, and capacity are validated against the state available when an action commits.
+New runs launched with this release use `ordered_business_commit.v1`. Model generation may run concurrently where configured. Business mutations are ordered by queue depth and then firm/department ID in the session workflow, and shared-state execution is serialized. Cash, stock, and capacity are validated against the state available when an action commits.
+
+Section 3.2 of the manuscript describes the execution configuration used for the archived experiments. Business operations at equal queue depth were dispatched concurrently within each workflow. The runtime collected their results before advancing to the next depth. Inspect the [published archives](data_download.md) for the recorded paper trajectories. A new run from the same scenario preset uses the execution protocol of this release.
 
 Mutation submissions carry a unique `submission_id` linked to a returned `receipt_id`. Repeating the same identity and body returns the stored receipt within the same live or restored checkpoint session; reusing the identity with a different body is rejected. Checkpoints retain these receipts. Recovery after an engine restart therefore restores the sealed session rather than replaying submissions into fresh state.
 

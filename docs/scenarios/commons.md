@@ -63,7 +63,7 @@ Follow the sequence **extraction decisions → aggregate pressure → stock/qual
 
 The resource panel shows stock, quality, collective extraction, and firm trajectories. Use its final-stock and cash displays alongside the action/receipt evidence in **Round View** and quantities in **Operations Review**.
 
-Threshold labels are configured indicators. A threshold crossing documents the modeled stock condition; financial damage requires corresponding finance records. In particular, the basic preset's finance and production-coupling switches differ from the stress presets, so their resource and profit curves answer different questions.
+The environment classifies warning and collapse using the post-extraction stock ratio. Figure 7(f) in the manuscript plots resource quality, measured after regeneration and before extraction, with 0.65 and 0.25 as visual reference levels. Use the stock-ratio records to check a warning or collapse event and the finance records to assess its financial effects. In particular, the basic preset's finance and production-coupling switches differ from the stress presets, so their resource and profit curves answer different questions.
 
 ## Files and implementation
 

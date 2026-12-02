@@ -4,7 +4,7 @@
 
 ## Organizational enterprise decisions
 
-The full organizational controller combines an enterprise Analyst with functional department Skills and private coordination. The Claude Agent SDK invokes the configured role-specific Skills. A department agent is a scoped decision role and Skill invocation; it does not require a different model provider or a permanent independent process for each department.
+The full organizational controller combines a Firm Analyst with functional department Skills and private coordination. The Claude Agent SDK invokes the configured role-specific Skills. A department agent is a scoped decision role and Skill invocation; it does not require a different model provider or a permanent independent process for each department.
 
 [EnterpriseRuntime.py](../agent/EnterpriseRuntime.py) manages firm working paths and context. [MultiEnterpriseAgentManager.py](../agent/MultiEnterpriseAgentManager.py) coordinates multiple firms. [The single-enterprise orchestrator](../runtime/single_enterprise/orchestrator.py) reuses this machinery for controlled FD cases.
 
@@ -42,9 +42,9 @@ For example, a staffing-constrained firm may diagnose missing production labor, 
 
 | Condition | Diagnosis | Functional decisions | Shared coordination |
 | --- | --- | --- | --- |
-| Full / MA | Enterprise Analyst | Department Skills | Enabled |
+| Full / MA (AG in the paper) | Firm Analyst | Department Skills | Enabled |
 | NA | Neutral interface in place of dynamic Analyst diagnosis | Department Skills | Enabled |
-| NC | Enterprise Analyst | Department Skills using authorized facts | Additional shared coordination/messages removed |
+| NC | Firm Analyst | Department Skills using authorized facts | Additional shared coordination/messages removed |
 | SA | Part of the unified enterprise decision | One enterprise LLM task covers enabled functions | Functions are consolidated in the enterprise context |
 
 SA is one decision maker per enterprise task/phase, not necessarily one provider request for an entire run: feedback attempts and trading phases can require further calls. In multi-enterprise SA, firms remain separate participants.

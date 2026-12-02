@@ -6,6 +6,8 @@
 
 Download [**Simulation Dataset v1.0.0 (`data-v1.0.0`)**](https://github.com/gogogoGoya/SupplyChainAgent-OrgEconSim/releases/tag/data-v1.0.0). This release contains **46 `.7z` run archives** and one [**RUN_INDEX.csv**](https://github.com/gogogoGoya/SupplyChainAgent-OrgEconSim/releases/download/data-v1.0.0/RUN_INDEX.csv) attachment. The data archives cover 25 FD runs, 20 economic-mechanism runs, and one 200-round sequential-shock run. Their recorded horizons total 1,500 rounds; 34 runs are LLM-driven and 12 use rule-based controllers.
 
+These archives correspond to the manuscript's 46 analyzed runs. Section 4.1 describes the selection from the development inventory based on code and configuration versions, protocol completeness, log traceability, and observed economic and execution outcomes. The FD evaluation window is R10–R19 after the R9 handover. Economic-mechanism summaries use R3–R37 and report terminal cumulative outcomes separately.
+
 The complete set of uploaded attachments totals approximately **44.63 MiB**. The published file manifests declare approximately **6.69 GiB** of uncompressed payload; allow at least **10 GiB** for extraction and filesystem overhead. You can download and load any subset.
 
 **The uploaded data format is `.7z`.** GitHub's automatically generated source ZIP/tarball contains the code, while the named `.7z` attachments contain the experiment records. Use the file links below or the release's **Assets** list.
